@@ -24,13 +24,16 @@
   <link rel="stylesheet" href="project-gallery.css" />
   <link rel="stylesheet" href="about-section.css" />
   <link rel="stylesheet" href="focus-visibility.css" />
-    <link rel="stylesheet" href="mobile-hero.css" />
+  <link rel="stylesheet" href="mobile-hero.css" />
+  <link rel="stylesheet" href="scroll-story.css" />
   <script src="script.js" defer></script>
+  <script src="scroll-story.js" defer></script>
 </head>
 
 <body>
   <div class="noise" aria-hidden="true"></div>
   <header class="topbar">
+    <div class="reading-progress" aria-hidden="true"></div>
     <a class="brand" href="#accueil" aria-label="Accueil"><span class="brand-mark">Dev<span>.</span></span><span
         class="brand-caption">KOUAME YAO EMMANUEL</a>
     <nav class="nav" id="nav" aria-label="Navigation principale">
@@ -59,8 +62,8 @@
       <div class="hero-visual reveal delay-2">
         <div class="visual-orbit orbit-one"></div>
         <div class="visual-orbit orbit-two"></div>
-        <div class="portrait-frame"><img src="assets/portrait-principal.jpeg"
-            alt="Portrait professionnel de l’étudiant MIAGE" fetchpriority="high" decoding="async" />
+        <div class="portrait-frame"><img src="assets/portrait-emmanuel.jpg"
+            alt="Portrait d’Emmanuel Yao, étudiant en MIAGE" width="960" height="1280" fetchpriority="high" decoding="async" />
           <div class="portrait-shade"></div>
           <div class="portrait-caption"><span class="portrait-label">EN QUELQUES MOTS</span><strong>Curieux par
               nature.<br /><span>Créateur par passion.</span></strong></div>
@@ -122,8 +125,18 @@
           class="heading-rule"></span><span class="section-note mono">2024 — 2026</span></div>
       <div class="projects-title reveal">
         <h2>Du concret.<br /><span class="muted-title">Du numérique utile.</span></h2>
-        <p>Des projets pensés pour répondre à des besoins réels. Ajoute tes captures dans les emplacements prévus.</p>
+        <p>Trois projets, trois besoins. Faites défiler pour découvrir les réalisations et leurs captures.</p>
       </div>
+      <div class="story-layout">
+      <aside class="story-visual" aria-hidden="true">
+        <div class="story-window">
+          <img class="story-image is-active" src="assets/site1.jpg" alt="" decoding="async" />
+          <img class="story-image" src="assets/monde1.jpg" alt="" loading="lazy" decoding="async" />
+          <img class="story-image" src="assets/elite1.jpg" alt="" loading="lazy" decoding="async" />
+        </div>
+        <div class="story-caption"><span class="story-count mono">01 / 03</span><span class="story-name">Escales locales</span></div>
+        <div class="story-track"><span></span></div>
+      </aside>
       <div class="project-list">
         <article class="project-card reveal" data-project="tourisme">
           <div class="project-media media-tourisme has-cover">
@@ -201,6 +214,7 @@
                   loading="lazy" /></a></div>
           </div>
         </article>
+      </div>
       </div>
     </section>
 
