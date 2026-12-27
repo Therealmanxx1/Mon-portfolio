@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://portfolio-emmanuel-yao.vercel.app/sitemap.xml
